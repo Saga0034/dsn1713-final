@@ -1,0 +1,192 @@
+// Custom.scss
+// This is the file you will want to update to customize your page.
+
+// Import Google fonts here
+
+
+@import url('https://fonts.googleapis.com/css2?family=Coiny&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+
+// Include any default variable overrides here (colors, font sizes, font family, etc..)
+
+$primary: #FF0099;
+$secondary: #A23E74;
+$highlight: #28D1F7;
+$accent: #8F4A4A;
+$light: #ffffff;
+$dark: #1a1a1a;
+
+$body-tertiary-bg:#FFB8E3;
+
+
+
+// Adjust nav link hover color here
+$navbar-light-color: #FF0099;
+$navbar-light-active-color:#FF0099;
+$navbar-light-hover-color:#A23E74;
+
+// Images
+
+.hero-img{
+
+  height: 60vh; 
+  object-fit: cover; 
+  filter: brightness(0.7);
+}
+  
+
+@media (min-width: 992px){
+  #hero .carosel-item img{
+    height: 70vh;
+  }
+}
+
+.about-img{
+  width: 100%;
+  object-fit: cover;
+  height: 360;
+  border-radius: 1.5rem;
+}
+
+.cupcake-img{
+  width: 100%;
+  object-fit: cover;
+  height: 344;
+  padding: 10px 5px;
+  border-radius: 20px;
+}
+
+// Typography
+
+$font-family-sans-serif: "Quicksand", sans-serif;
+$headings-font-family: "Coiny", serif;
+
+.bigger-font{
+
+  font-size: 1.3rem;
+}
+
+$h1-font-size: 6rem;
+$h2-font-size: 3rem;
+$h3-font-size: 1.953rem;
+$h4-font-size: 1.563rem;
+$h5-font-size: 1.4rem;
+$h6-font-size: 1rem;
+
+$border-color:#28D1F7;
+$border-width:( 1px );
+
+
+.h1-color{
+  color: #8F4A4A;
+}
+
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+
+
+
+// Add additional custom code here
+
+.btn-featured{
+    width: 100%;
+}
+
+body{
+    hyphens: auto;
+    word-break: break-word;
+}
+
+@-webkit-keyframes hvr-icon-bob {
+  0% {
+    -webkit-transform: translateY(-6px);
+    transform: translateY(-6px);
+  }
+  50% {
+    -webkit-transform: translateY(-2px);
+    transform: translateY(-2px);
+  }
+  100% {
+    -webkit-transform: translateY(-6px);
+    transform: translateY(-6px);
+  }
+}
+@keyframes hvr-icon-bob {
+  0% {
+    -webkit-transform: translateY(-6px);
+    transform: translateY(-6px);
+  }
+  50% {
+    -webkit-transform: translateY(-2px);
+    transform: translateY(-2px);
+  }
+  100% {
+    -webkit-transform: translateY(-6px);
+    transform: translateY(-6px);
+  }
+}
+@-webkit-keyframes hvr-icon-bob-float {
+  100% {
+    -webkit-transform: translateY(-6px);
+    transform: translateY(-6px);
+  }
+}
+@keyframes hvr-icon-bob-float {
+  100% {
+    -webkit-transform: translateY(-6px);
+    transform: translateY(-6px);
+  }
+}
+.hvr-icon-bob {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+}
+.hvr-icon-bob .hvr-icon {
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+}
+.hvr-icon-bob:hover .hvr-icon, .hvr-icon-bob:focus .hvr-icon, .hvr-icon-bob:active .hvr-icon {
+  -webkit-animation-name: hvr-icon-bob-float, hvr-icon-bob;
+  animation-name: hvr-icon-bob-float, hvr-icon-bob;
+  -webkit-animation-duration: .3s, 1.5s;
+  animation-duration: .3s, 1.5s;
+  -webkit-animation-delay: 0s, .3s;
+  animation-delay: 0s, .3s;
+  -webkit-animation-timing-function: ease-out, ease-in-out;
+  animation-timing-function: ease-out, ease-in-out;
+  -webkit-animation-iteration-count: 1, infinite;
+  animation-iteration-count: 1, infinite;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  -webkit-animation-direction: normal, alternate;
+  animation-direction: normal, alternate;
+}
+
+
+footer li {
+    text-decoration: none;
+}
+
+footer a {
+  color: #A23E74;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+
