@@ -11920,11 +11920,6 @@ textarea.form-control-lg {
   width: 100%;
 }
 
-body {
-  hyphens: auto;
-  word-break: break-word;
-}
-
 @-webkit-keyframes hvr-icon-bob {
   0% {
     -webkit-transform: translateY(-6px);
